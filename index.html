@@ -6,49 +6,60 @@
     <title>Taller con Tailwind</title>
   </head>
   <body class="bg-slate-900 text-white">
-<header class="bg-slate-950 bg-radial-[at_90%_15%] from-amber-500/25 via-slate-950 via-50% to-slate-950 text-white">
-  
-  <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+<header class="bg-slate-950 bg-radial-[at_90%_15%] from-amber-500/20 via-slate-950 via-50% to-slate-950 text-white">
+  <div class="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
     <a href="#" class="flex items-center gap-2 font-bold text-lg text-white">
+      <span class="text-amber-400"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-5 h-5 text-amber-400">
+            <g id="_01_align_center" data-name="01 align center">
+              <path fill="currentColor" d="M24,22.586l-6.262-6.262a10.016,10.016,0,1,0-1.414,1.414L22.586,24ZM10,18a8,8,0,1,1,8-8A8.009,8.009,0,0,1,10,18Z"/>
+            </g>
+</svg>
+      </span>
       <span>Lex & Orden</span>
     </a>
 
-    <nav class="flex items-center gap-6 text-sm text-slate-300">
-      <a href="#servicios" class="hover:text-amber-400">Servicios</a>
-      <a href="#galeria" class="hover:text-amber-400">Galería</a>
-      <a href="#proceso" class="hover:text-amber-400">Proceso</a>
-      <a href="#resenas" class="hover:text-amber-400">Reseñas</a>
-      <a href="#contacto" class="hover:text-amber-400">Contacto</a>
+    <nav class="flex flex-col md:flex-row items-center gap-4 md:gap-8 text-sm text-slate-300">
+      <a href="#servicios" class="hover:text-amber-400 transition-colors">Servicios</a>
+      <a href="#galeria" class="hover:text-amber-400 transition-colors">Galería</a>
+      <a href="#proceso" class="hover:text-amber-400 transition-colors">Proceso</a>
+      <a href="#resenas" class="hover:text-amber-400 transition-colors">Reseñas</a>
+      <a href="#contacto" class="hover:text-amber-400 transition-colors">Contacto</a>
     </nav>
   </div>
 
-  <div class="max-w-7xl mx-auto px-6 py-16">
-    <div class="max-w-xl text-left">
+  <section class="max-w-7xl mx-auto px-6 py-12 md:py-20 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+    <div>
       <span class="inline-block text-xs font-semibold uppercase tracking-widest text-amber-400 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full mb-4">
         Abogacía Penal e Investigación Privada
       </span>
-
-      <h1 class="text-4xl md:text-5xl font-bold tracking-tight leading-tight text-white">
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight leading-tight">
         Defensa estratégica respaldada por evidencia real
       </h1>
-
       <p class="mt-4 text-slate-400 text-base leading-relaxed">
         Combinamos rigor jurídico, peritaje policial y análisis investigativo para proteger tus derechos en cada etapa del proceso legal.
       </p>
-
-      <div class="mt-8 flex items-center gap-4">
-        <a href="#contacto" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-sm px-5 py-3 rounded-lg transition-colors">
+      <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+        <a href="#contacto" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-sm px-6 py-3 rounded-lg text-center transition-colors">
           Solicitar consulta
         </a>
-        <a href="#proceso" class="bg-slate-800/80 hover:bg-slate-700 text-white border border-slate-700 font-medium text-sm px-5 py-3 rounded-lg transition-colors">
-          Ver metodología
+        <a href="#servicios" class="bg-slate-800/80 hover:bg-slate-700 text-white border border-slate-700 font-medium text-sm px-6 py-3 rounded-lg text-center transition-colors">
+          Ver áreas clave
         </a>
       </div>
     </div>
-  </div>
 
-   <div class="max-w-xl text-left">
-
+    <div class="flex justify-center lg:justify-end">
+      <article class="bg-slate-800/80 backdrop-blur-sm border border-slate-700/80 rounded-2xl p-8 w-full max-w-xs flex flex-col items-center text-center shadow-2xl">
+      
+          <img src="/src/img/courthouse.png" alt="Icono de búsqueda" class="w-50 h-50 text-amber-400">
+        
+        <p class="text-amber-400 font-semibold text-sm tracking-wide">
+          Respaldo Legal Integral
+        </p>
+      </article>
+    </div>
+  </section>
+</header>
 
     
    </div>
